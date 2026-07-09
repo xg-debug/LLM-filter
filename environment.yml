@@ -1,0 +1,5 @@
+name: filter
+channels:
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+prefix: /home/root_gdut/miniconda3/envs/filter

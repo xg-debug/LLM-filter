@@ -1,0 +1,12 @@
+uvicorn 
+xlrd 
+redis 
+requests
+numpy
+pandas
+jinja2
+fastapi
+cffi
+pypinyin
+allpairspy
+openpyxl
